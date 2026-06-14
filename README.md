@@ -6,7 +6,7 @@ Welcome to my personal portfolio repository! This is a modern, responsive, and h
 
 ## 🚀 Live Demo
 
-You can view the live portfolio at: [https://tamilarasan.vercel.app](https://tamilarasan.vercel.app)
+You can view the live portfolio at: [https://tamilarasan-portfolio-six.vercel.app/](https://tamilarasan-portfolio-six.vercel.app/)
 
 ## 👨‍💻 About Me
 
