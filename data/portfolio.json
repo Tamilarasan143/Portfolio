@@ -1,0 +1,333 @@
+{
+  "personal": {
+    "name": "Tamilarasan Elumalai",
+    "title": "Associate Product Developer",
+    "subtitle": "Frontend Engineer | React.js, Next.js & TypeScript",
+    "location": "Chennai,Tamil Nadu, India",
+    "email": "tamilarasan1432000@gmail.com",
+    "phone": "+91 82482 93595",
+    "about": "Software Engineer with 3.5+ years of experience specializing in React.js, Next.js, TypeScript, and modern frontend development. Currently contributing to Power BI custom visuals and Microsoft Fabric solutions at Lumel Technologies.",
+    "aboutLong": "Experienced in building scalable web applications, developing reusable component architectures, integrating APIs, and delivering responsive user experiences. Currently working as an Associate Product Developer at Lumel Technologies, contributing to Power BI custom visuals including Gantt Chart and Calendar visualizations, as well as Microsoft Fabric solutions. Passionate about frontend architecture, data visualization, performance optimization, and AI-assisted software development.",
+    "profileImage": "/images/profile.png",
+    "linkedInProfileImage": "https://media.licdn.com/dms/image/v2/D5603AQGqCqocMBjExw/profile-displayphoto-shrink_800_800/B56Za9ogwcGkAc-/0/1746938237018?e=1782950400&v=beta&t=OSRi8a6NfCARNAfVcoM7CeJQezKsr0N0rqamfKhqnlg",
+    "resume": "/resume/Tamilarasan_Elumalai_Resume.pdf",
+    "availability": "Open to Frontend Engineer and Product Engineer opportunities"
+  },
+
+  "socials": {
+    "github": "https://github.com/Tamilarasan143",
+    "linkedin": "https://www.linkedin.com/in/tamilarasan-elumalai-785134229",
+    "leetcode": "https://leetcode.com/u/lWc69GzE7y",
+    "portfolio": "https://tamilarasan.vercel.app"
+  },
+
+  "stats": [
+    { "label": "Years Experience", "value": "3.5+", "icon": "calendar" },
+    { "label": "Products Built", "value": "5+", "icon": "folder" },
+    { "label": "Technologies", "value": "20+", "icon": "code" },
+    { "label": "Enterprise Products", "value": "3+", "icon": "users" }
+  ],
+
+  "skills": {
+    "frontend": [
+      { "name": "React.js", "level": 95, "icon": "⚛️" },
+      { "name": "Next.js", "level": 92, "icon": "▲" },
+      { "name": "TypeScript", "level": 90, "icon": "🔷" },
+      { "name": "JavaScript", "level": 95, "icon": "🟡" },
+      { "name": "HTML5", "level": 98, "icon": "🌐" },
+      { "name": "CSS3", "level": 95, "icon": "🎨" },
+      { "name": "Tailwind CSS", "level": 93, "icon": "💨" },
+      { "name": "Redux", "level": 85, "icon": "🔄" }
+    ],
+    "uiLibraries": [
+      { "name": "ShadCN UI", "level": 90, "icon": "🎯" },
+      { "name": "Material UI", "level": 85, "icon": "🎁" },
+      { "name": "Headless UI", "level": 88, "icon": "🔧" },
+      { "name": "Radix UI", "level": 87, "icon": "⭕" }
+    ],
+    "backend": [
+      { "name": "Node.js", "level": 80, "icon": "🟢" },
+      { "name": "Express.js", "level": 78, "icon": "⚡" },
+      { "name": "Firebase", "level": 82, "icon": "🔥" },
+      { "name": "Supabase", "level": 80, "icon": "⚡" }
+    ],
+    "database": [{ "name": "PostgreSQL", "level": 75, "icon": "🐘" }],
+    "tools": [
+      { "name": "Git", "level": 92, "icon": "📦" },
+      { "name": "GitHub", "level": 92, "icon": "🐙" },
+      { "name": "VS Code", "level": 98, "icon": "💻" },
+      { "name": "Figma", "level": 80, "icon": "🎨" },
+      { "name": "Postman", "level": 85, "icon": "📮" }
+    ]
+  },
+
+  "expertise": [
+    "React.js & Next.js Architecture",
+    "TypeScript & JavaScript (ES2023+)",
+    "Tailwind CSS & CSS-in-JS",
+    "Performance Optimization",
+    "UI/UX Implementation",
+    "API Integration",
+    "Testing (Jest, RTL)",
+    "Agile & CI/CD workflows"
+  ],
+
+  "experience": [
+    {
+      "id": "exp1",
+      "company": "Lumel Technologies",
+      "role": "Associate Product Developer",
+      "type": "Full-time",
+      "duration": "Aug 2025 – Present",
+      "location": "Chennai, Tamil Nadu",
+      "description": "Contributing to enterprise-grade Power BI custom visuals and Microsoft Fabric solutions, focusing on performance, scalability, and data visualization experiences.",
+      "technologies": [
+        "TypeScript",
+        "JavaScript",
+        "Redux Toolkit",
+        "Canvas API",
+        "Microsoft Power BI",
+        "Microsoft Fabric",
+        "Power BI Custom Visual SDK"
+      ],
+      "responsibilities": [
+        "Contributing to the development and enhancement of enterprise-grade Power BI custom visuals, primarily Gantt Chart and Calendar visualizations",
+        "Implementing new features, UI improvements, and business logic enhancements",
+        "Developing and maintaining complex TypeScript-based frontend modules using Canvas rendering techniques",
+        "Investigating and resolving UI, rendering, scheduling, and date calculation issues across large-scale datasets",
+        "Optimizing application performance and improving visual responsiveness",
+        "Collaborating with QA Engineers, Designers, and Developers in Agile development cycles",
+        "Contributing to Microsoft Fabric-based solutions, including PowerTable",
+        "Utilizing AI-assisted development tools for debugging, code reviews, root cause analysis, and refactoring"
+      ],
+      "achievements": [
+        "Delivered multiple enhancements for Gantt Chart and Calendar Power BI visuals",
+        "Improved product stability through bug fixes, rendering optimizations, and performance improvements"
+      ]
+    },
+    {
+      "id": "exp2",
+      "company": "Lynexsoft",
+      "role": "Founding Engineer",
+      "type": "Full-time",
+      "duration": "Nov 2022 – Aug 2025",
+      "location": "Dindigul, Tamil Nadu",
+      "description": "Designed and developed scalable web applications and SaaS products using React.js, Next.js, and TypeScript.",
+      "technologies": [
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Material UI",
+        "TanStack Query",
+        "GitHub Actions",
+        "GitLab CI"
+      ],
+      "responsibilities": [
+        "Designed, developed, and maintained scalable web applications",
+        "Built responsive and accessible UI components",
+        "Integrated RESTful APIs using TanStack Query",
+        "Automated CI/CD pipelines using GitHub Actions and GitLab CI",
+        "Collaborated with designers and backend teams to deliver production-ready features",
+        "Leveraged AI-assisted development tools for debugging, refactoring, and feature delivery"
+      ],
+      "achievements": [
+        "Improved page load speed by 30% through code splitting and dynamic imports",
+        "Contributed to multiple SaaS products across project management and hospitality domains"
+      ]
+    },
+    {
+      "id": "exp3",
+      "company": "Lynexsoft",
+      "role": "Software Developer Intern",
+      "type": "Internship",
+      "duration": "Feb 2023 – Dec 2023",
+      "location": "Dindigul, Tamil Nadu",
+      "description": "Worked on POS and reservation solutions for hospitality businesses.",
+      "technologies": ["React.js", "TypeScript", "Material UI", "REST API"],
+      "responsibilities": [
+        "Built and maintained POS and reservation modules",
+        "Developed admin interfaces for bookings, inventory, and staff management",
+        "Integrated RESTful APIs for transaction and reservation workflows",
+        "Created reusable UI components and responsive layouts"
+      ],
+      "achievements": [
+        "Successfully delivered core modules used in production hospitality workflows"
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "id": "proj1",
+      "title": "Power BI Custom Visuals & Microsoft Fabric Solutions",
+      "description": "Enterprise-grade Power BI custom visual development focused on Gantt Chart, Calendar visualizations, and Microsoft Fabric solutions.",
+      "longDescription": "Contributed to Power BI custom visuals by implementing layout management, timeline rendering, scheduling workflows, date calculations, and performance optimizations. Also contributed to Microsoft Fabric solutions including PowerTable.",
+      "image": "/images/projects/power-bi-custom-visuals.png",
+      "github": "",
+      "demo": "",
+      "technologies": [
+        "TypeScript",
+        "JavaScript",
+        "Redux Toolkit",
+        "Canvas API",
+        "Microsoft Power BI",
+        "Microsoft Fabric",
+        "Power BI Custom Visual SDK"
+      ],
+      "features": [
+        "Gantt Chart visualization",
+        "Calendar visualization",
+        "Canvas-based rendering",
+        "Large dataset support",
+        "Scheduling workflows",
+        "PowerTable enhancements"
+      ],
+      "stats": {},
+      "category": "Enterprise",
+      "featured": true
+    },
+    {
+      "id": "proj2",
+      "title": "Qwik Bug",
+      "description": "Project management platform supporting task planning, collaboration, and project workflows.",
+      "longDescription": "Developed a project management application with task boards, planning modules, meeting notes, and role-based access control.",
+      "image": "/images/projects/qwik-bug.png",
+      "github": "",
+      "demo": "",
+      "technologies": [
+        "Next.js",
+        "React.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "TanStack Query"
+      ],
+      "features": [
+        "Task management",
+        "Planning modules",
+        "Meeting notes",
+        "Role-based access control",
+        "Responsive UI"
+      ],
+      "stats": {},
+      "category": "SaaS",
+      "featured": true
+    },
+    {
+      "id": "proj3",
+      "title": "Iggloo Web App",
+      "description": "Hotel management platform for bookings, check-in/out, and room assignments.",
+      "longDescription": "Built a hotel management system with booking management, role-based access control, and operational dashboards.",
+      "image": "/images/projects/iggloo.png",
+      "github": "",
+      "demo": "",
+      "technologies": [
+        "Next.js",
+        "React.js",
+        "TypeScript",
+        "Material UI",
+        "TanStack Query"
+      ],
+      "features": [
+        "Hotel booking management",
+        "Check-in and check-out workflows",
+        "Room assignment",
+        "Role-based access control",
+        "Responsive dashboards"
+      ],
+      "stats": {},
+      "category": "Business",
+      "featured": true
+    },
+    {
+      "id": "proj4",
+      "title": "Jspa POS & Reservation",
+      "description": "POS and reservation platform for hospitality businesses.",
+      "longDescription": "Developed reservation management, booking workflows, inventory management, and administrative interfaces.",
+      "image": "/images/projects/jspa-pos.png",
+      "github": "",
+      "demo": "",
+      "technologies": ["React.js", "TypeScript", "Material UI", "REST API"],
+      "features": [
+        "Reservation management",
+        "Inventory tracking",
+        "Staff management",
+        "POS workflows",
+        "Responsive UI"
+      ],
+      "stats": {},
+      "category": "Business",
+      "featured": true
+    },
+    {
+      "id": "proj5",
+      "title": "Bug Maintenance WebApp",
+      "description": "Bug tracking and management platform integrated with Trello APIs.",
+      "longDescription": "A bug management solution that enables teams to report, organize, prioritize, and track bugs efficiently. Integrated with Trello APIs to streamline issue tracking and project maintenance workflows.",
+      "image": "/images/projects/bug-maintenance.png",
+      "github": "",
+      "demo": "https://bug-maintenance.vercel.app/",
+      "technologies": [
+        "React.js",
+        "TypeScript",
+        "Material UI",
+        "REST API",
+        "Trello API"
+      ],
+      "features": [
+        "Bug reporting",
+        "Priority management",
+        "Status tracking",
+        "Trello integration",
+        "Bug lifecycle management"
+      ],
+      "stats": {},
+      "category": "Productivity",
+      "featured": true
+    }
+  ],
+
+  "education": [
+    {
+      "id": "edu1",
+      "institution": "Paavai College of Engineering",
+      "degree": "Bachelor of Engineering (B.E.)",
+      "field": "Electrical and Electronics Engineering",
+      "duration": "2017 – 2021",
+      "location": "Namakkal, Tamil Nadu",
+      "grade": "",
+      "highlights": []
+    }
+  ],
+
+  "certifications": [
+    {
+      "id": "cert1",
+      "title": "Online Python Assessment",
+      "issuer": "IIT Bombay",
+      "date": "2019",
+      "credentialId": "",
+      "url": ""
+    },
+    {
+      "id": "cert2",
+      "title": "Intel Distribution of OpenVINO Toolkit Training",
+      "issuer": "Intel",
+      "date": "2020",
+      "credentialId": "",
+      "url": ""
+    },
+    {
+      "id": "cert3",
+      "title": "Java Selenium Certification",
+      "issuer": "Greens Technology",
+      "date": "2022",
+      "credentialId": "",
+      "url": ""
+    }
+  ],
+
+  "testimonials": [],
+
+  "blogs": []
+}
