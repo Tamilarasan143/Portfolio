@@ -111,7 +111,7 @@ export default function Skills({ skills }: SkillsProps) {
               className={`relative px-5 py-2.5 rounded-xl text-sm font-semibold transition-all ${
                 activeCategory === cat.key
                   ? "text-white shadow-lg"
-                  : "text-slate-700 dark:text-slate-400 bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-500/30"
+                  : "text-slate-800 dark:text-slate-400 bg-slate-50 dark:bg-slate-900/50 border border-slate-300 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-500/30"
               }`}
             >
               {activeCategory === cat.key && (

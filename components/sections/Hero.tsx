@@ -45,7 +45,7 @@ function TypingText() {
   }, [displayed, deleting, index]);
 
   return (
-    <span className="text-indigo-400 dark:text-indigo-400">
+    <span className="text-indigo-600 dark:text-indigo-400">
       {displayed}
       <span className="animate-pulse">|</span>
     </span>
@@ -228,7 +228,7 @@ export default function Hero({ personal, socials }: HeroProps) {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5 }}
-              className="text-base sm:text-lg text-slate-700 dark:text-slate-400 leading-relaxed mb-4 max-w-lg"
+              className="text-base sm:text-lg text-slate-800 dark:text-slate-400 leading-relaxed mb-4 max-w-lg"
             >
               {personal.about}
             </motion.p>
@@ -238,7 +238,7 @@ export default function Hero({ personal, socials }: HeroProps) {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.55 }}
-              className="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400 mb-8"
+              className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-400 mb-8"
             >
               <MapPin className="w-4 h-4 text-indigo-500" />
               {personal.location}
@@ -276,7 +276,7 @@ export default function Hero({ personal, socials }: HeroProps) {
                 onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
                 whileHover={{ scale: 1.03, y: -2 }}
                 whileTap={{ scale: 0.97 }}
-                className="flex items-center gap-2 px-6 py-3 text-sm font-semibold text-slate-700 dark:text-slate-300 bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors shadow-sm"
+                className="flex items-center gap-2 px-6 py-3 text-sm font-semibold text-slate-800 dark:text-slate-300 bg-slate-50 dark:bg-slate-800/50 border border-slate-300 dark:border-slate-700 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-colors shadow-sm"
               >
                 <Mail className="w-4 h-4" />
                 Contact Me
@@ -290,7 +290,7 @@ export default function Hero({ personal, socials }: HeroProps) {
               transition={{ delay: 0.7 }}
               className="flex items-center gap-1"
             >
-              <span className="text-sm text-slate-500 dark:text-slate-400 mr-2">Find me on</span>
+              <span className="text-sm text-slate-600 dark:text-slate-400 mr-2">Find me on</span>
               {socailLinks.map((social, i) => (
                 <motion.a
                   key={social.label}
@@ -302,7 +302,7 @@ export default function Hero({ personal, socials }: HeroProps) {
                   transition={{ delay: 0.7 + i * 0.1, type: "spring", stiffness: 300 }}
                   whileHover={{ y: -3, scale: 1.1 }}
                   whileTap={{ scale: 0.9 }}
-                  className={`w-10 h-10 rounded-xl flex items-center justify-center text-slate-600 dark:text-slate-400 bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 ${social.color} hover:border-current transition-all shadow-sm`}
+                  className={`w-10 h-10 rounded-xl flex items-center justify-center text-slate-700 dark:text-slate-400 bg-slate-50 dark:bg-slate-800/50 border border-slate-300 dark:border-slate-700 ${social.color} hover:border-current transition-all shadow-sm`}
                   aria-label={social.label}
                 >
                   <social.icon className="w-4 h-4" />
@@ -399,22 +399,22 @@ export default function Hero({ personal, socials }: HeroProps) {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 1 }}
-                className="absolute -bottom-6 left-1/2 -translate-x-1/2 glass rounded-xl px-6 py-3 shadow-xl border border-white/20 dark:border-slate-700/50 whitespace-nowrap"
+                className="absolute -bottom-6 left-1/2 -translate-x-1/2 glass rounded-xl px-6 py-3 shadow-xl border border-slate-300/60 dark:border-slate-700/50 whitespace-nowrap"
               >
                 <div className="flex items-center gap-4 text-sm">
                   <div className="text-center">
                     <div className="font-bold text-slate-900 dark:text-white">3+</div>
-                    <div className="text-slate-600 dark:text-slate-400 text-xs">Years</div>
+                    <div className="text-slate-700 dark:text-slate-400 text-xs">Years</div>
                   </div>
                   <div className="w-px h-8 bg-slate-200 dark:bg-slate-700" />
                   <div className="text-center">
                     <div className="font-bold text-slate-900 dark:text-white">20+</div>
-                    <div className="text-slate-600 dark:text-slate-400 text-xs">Projects</div>
+                    <div className="text-slate-700 dark:text-slate-400 text-xs">Projects</div>
                   </div>
                   <div className="w-px h-8 bg-slate-200 dark:bg-slate-700" />
                   <div className="text-center">
                     <div className="font-bold text-slate-900 dark:text-white">25+</div>
-                    <div className="text-slate-600 dark:text-slate-400 text-xs">Skills</div>
+                    <div className="text-slate-700 dark:text-slate-400 text-xs">Skills</div>
                   </div>
                 </div>
               </motion.div>

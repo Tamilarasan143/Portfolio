@@ -108,7 +108,7 @@ export default function About({ personal, stats , expertise}: AboutProps) {
                     Available
                   </motion.div>
                 </div>
-                <p className="text-xs text-slate-700 dark:text-slate-400 leading-relaxed line-clamp-2">
+                <p className="text-xs text-slate-800 dark:text-slate-400 leading-relaxed line-clamp-2">
                   {personal.about}
                 </p>
               </motion.div>
@@ -139,12 +139,12 @@ export default function About({ personal, stats , expertise}: AboutProps) {
                 <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-3">
                   Building the web, one component at a time
                 </h3>
-                <p className="text-slate-700 dark:text-slate-400 leading-relaxed">
+                <p className="text-slate-800 dark:text-slate-400 leading-relaxed">
                   {personal.about}
                 </p>
               </div>
 
-              <p className="text-slate-700 dark:text-slate-400 leading-relaxed">
+              <p className="text-slate-800 dark:text-slate-400 leading-relaxed">
                 {personal.aboutLong}
               </p>
 
@@ -161,7 +161,7 @@ export default function About({ personal, stats , expertise}: AboutProps) {
                       whileInView={{ opacity: 1, x: 0 }}
                       viewport={{ once: true }}
                       transition={{ delay: i * 0.05 }}
-                      className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-400"
+                      className="flex items-center gap-2 text-sm text-slate-800 dark:text-slate-400"
                     >
                       <CheckCircle2 className="w-4 h-4 text-indigo-500 flex-shrink-0" />
                       {item}
@@ -207,7 +207,7 @@ export default function About({ personal, stats , expertise}: AboutProps) {
                   <div className="text-3xl font-bold text-slate-900 dark:text-white mb-1">
                     <AnimatedCounter value={stat.value} inView={inView} />
                   </div>
-                  <div className="text-sm text-slate-600 dark:text-slate-400">{stat.label}</div>
+                  <div className="text-sm text-slate-700 dark:text-slate-400">{stat.label}</div>
                   {/* Hover glow */}
                   <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/0 to-purple-500/0 group-hover:from-indigo-500/5 group-hover:to-purple-500/5 transition-all rounded-2xl" />
                 </div>

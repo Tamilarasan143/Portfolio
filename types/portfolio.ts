@@ -44,6 +44,8 @@ export interface Skills {
 export interface Experience {
   id: string;
   company: string;
+  companyUrl?: string;
+  companyImage?: string;
   role: string;
   type: string;
   duration: string;

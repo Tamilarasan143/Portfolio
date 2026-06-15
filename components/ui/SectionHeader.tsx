@@ -56,7 +56,7 @@ export default function SectionHeader({
           viewport={{ once: true }}
           transition={{ delay: 0.3 }}
           className={cn(
-            "text-slate-700 dark:text-slate-400 text-base sm:text-lg leading-relaxed",
+            "text-slate-800 dark:text-slate-400 text-base sm:text-lg leading-relaxed",
             align === "center" ? "max-w-2xl mx-auto" : "max-w-2xl"
           )}
         >

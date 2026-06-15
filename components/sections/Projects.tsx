@@ -105,7 +105,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
           <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-2 group-hover:text-indigo-500 transition-colors">
             {project.title}
           </h3>
-          <p className="text-sm text-slate-700 dark:text-slate-400 leading-relaxed mb-4 line-clamp-2">
+          <p className="text-sm text-slate-800 dark:text-slate-400 leading-relaxed mb-4 line-clamp-2">
             {project.description}
           </p>
 
@@ -115,7 +115,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
               {project.features.slice(0, 3).map((feature) => (
                 <div
                   key={feature}
-                  className="flex items-center gap-1 text-xs text-slate-600 dark:text-slate-400"
+                  className="flex items-center gap-1 text-xs text-slate-700 dark:text-slate-400"
                 >
                   <ChevronRight className="w-3 h-3 text-indigo-400" />
                   {feature}
@@ -126,15 +126,15 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
 
           {/* Stats */}
           <div className="flex items-center gap-4 mb-4 py-3 border-t border-slate-100 dark:border-slate-800">
-            <div className="flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-400">
+            <div className="flex items-center gap-1.5 text-xs text-slate-700 dark:text-slate-400">
               <Star className="w-3.5 h-3.5 text-amber-400" />
               {project.stats.stars}
             </div>
-            <div className="flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-400">
+            <div className="flex items-center gap-1.5 text-xs text-slate-700 dark:text-slate-400">
               <GitFork className="w-3.5 h-3.5 text-indigo-400" />
               {project.stats.forks}
             </div>
-            <div className="flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-400">
+            <div className="flex items-center gap-1.5 text-xs text-slate-700 dark:text-slate-400">
               <Users className="w-3.5 h-3.5 text-green-400" />
               {project.stats.users} users
             </div>
@@ -199,7 +199,7 @@ export default function Projects({ projects, socials }: ProjectsProps) {
               className={`relative flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-semibold transition-all ${
                 filter === cat
                   ? "text-white"
-                  : "text-slate-700 dark:text-slate-400 bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-500/30"
+                  : "text-slate-800 dark:text-slate-400 bg-slate-50 dark:bg-slate-900/50 border border-slate-300 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-500/30"
               }`}
             >
               {filter === cat && (
@@ -245,7 +245,7 @@ export default function Projects({ projects, socials }: ProjectsProps) {
             rel="noopener noreferrer"
             whileHover={{ scale: 1.03, y: -2 }}
             whileTap={{ scale: 0.97 }}
-            className="inline-flex items-center gap-2 px-8 py-3.5 text-sm font-semibold text-slate-700 dark:text-slate-300 bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700 rounded-xl hover:border-indigo-300 dark:hover:border-indigo-500/30 transition-all shadow-sm hover:shadow-lg"
+            className="inline-flex items-center gap-2 px-8 py-3.5 text-sm font-semibold text-slate-800 dark:text-slate-300 bg-slate-50 dark:bg-slate-900/50 border border-slate-300 dark:border-slate-700 rounded-xl hover:border-indigo-300 dark:hover:border-indigo-500/30 transition-all shadow-sm hover:shadow-lg"
           >
             <GitFork className="w-4 h-4" />
             View All Projects on GitHub

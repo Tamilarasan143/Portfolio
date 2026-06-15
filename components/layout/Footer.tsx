@@ -55,7 +55,7 @@ export default function Footer({ personal, socials }: FooterProps) {
                 <span className="text-indigo-500">.</span>dev
               </span>
             </div>
-            <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-xs mb-4">
+            <p className="text-sm text-slate-700 dark:text-slate-400 leading-relaxed max-w-xs mb-4">
               {personal.title} building modern, performant web experiences with React, Next.js & TypeScript.
             </p>
             <div className="flex gap-2">
@@ -67,7 +67,7 @@ export default function Footer({ personal, socials }: FooterProps) {
                   rel="noopener noreferrer"
                   whileHover={{ y: -2, scale: 1.1 }}
                   whileTap={{ scale: 0.9 }}
-                  className="w-9 h-9 rounded-lg flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 bg-slate-100 dark:bg-slate-800/50 hover:bg-indigo-50 dark:hover:bg-indigo-500/10 transition-all"
+                  className="w-9 h-9 rounded-lg flex items-center justify-center text-slate-700 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 bg-slate-100 dark:bg-slate-800/50 hover:bg-indigo-50 dark:hover:bg-indigo-500/10 transition-all"
                   aria-label={s.label}
                 >
                   <s.icon className="w-4 h-4" />
@@ -86,7 +86,7 @@ export default function Footer({ personal, socials }: FooterProps) {
                 <li key={link.href}>
                   <button
                     onClick={() => handleNavClick(link.href)}
-                    className="text-sm text-slate-600 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors"
+                    className="text-sm text-slate-700 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors"
                   >
                     {link.label}
                   </button>
@@ -103,17 +103,17 @@ export default function Footer({ personal, socials }: FooterProps) {
             <div className="space-y-2">
               <a
                 href={`mailto:${personal.email}`}
-                className="block text-sm text-slate-600 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors"
+                className="block text-sm text-slate-700 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors"
               >
                 {personal.email}
               </a>
               <a
                 href={`tel:${personal.phone}`}
-                className="block text-sm text-slate-600 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors"
+                className="block text-sm text-slate-700 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors"
               >
                 {personal.phone}
               </a>
-              <p className="text-sm text-slate-600 dark:text-slate-400">{personal.location}</p>
+              <p className="text-sm text-slate-700 dark:text-slate-400">{personal.location}</p>
               <div className="flex items-center gap-1.5 text-sm text-green-500 dark:text-green-400 mt-2">
                 <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
                 {personal.availability}
@@ -124,7 +124,7 @@ export default function Footer({ personal, socials }: FooterProps) {
 
         {/* Bottom bar */}
         <div className="mt-10 pt-6 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 transition-colors duration-300">
-          <p className="text-sm text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
+          <p className="text-sm text-slate-600 dark:text-slate-400 flex items-center gap-1.5">
             © {new Date().getFullYear()} {personal.name}. Built with
             <Heart className="w-3.5 h-3.5 text-red-400 fill-red-400" />
             using Next.js & Tailwind CSS
@@ -134,7 +134,7 @@ export default function Footer({ personal, socials }: FooterProps) {
             onClick={scrollToTop}
             whileHover={{ y: -2, scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="flex items-center gap-2 px-4 py-2 text-xs font-medium text-slate-600 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 bg-slate-100 dark:bg-slate-800/50 hover:bg-indigo-50 dark:hover:bg-indigo-500/10 rounded-lg transition-all"
+            className="flex items-center gap-2 px-4 py-2 text-xs font-medium text-slate-700 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 bg-slate-100 dark:bg-slate-800/50 hover:bg-indigo-50 dark:hover:bg-indigo-500/10 rounded-lg transition-all"
           >
             <ArrowUp className="w-3.5 h-3.5" />
             Back to top

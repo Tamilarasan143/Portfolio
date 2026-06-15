@@ -118,7 +118,7 @@ export default function Contact({ personal, socials }: ContactProps) {
               <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">
                 Contact Information
               </h3>
-              <p className="text-sm text-slate-700 dark:text-slate-400 leading-relaxed">
+              <p className="text-sm text-slate-800 dark:text-slate-400 leading-relaxed">
                 I&apos;m currently {personal.availability.toLowerCase()}. Feel free to reach out — I&apos;ll respond within 24 hours.
               </p>
             </div>
@@ -133,14 +133,14 @@ export default function Contact({ personal, socials }: ContactProps) {
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.1 }}
                   whileHover={{ x: 4 }}
-                  className="flex items-center gap-4 p-4 rounded-xl bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-500/30 transition-all group"
+                  className="flex items-center gap-4 p-4 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-300 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-500/30 transition-all group"
                 >
                   <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${item.color} flex items-center justify-center shadow-md flex-shrink-0`}>
                     <item.icon className="w-4 h-4 text-white" />
                   </div>
                   <div>
-                    <div className="text-xs text-slate-500 dark:text-slate-400 mb-0.5">{item.label}</div>
-                    <div className="text-sm font-medium text-slate-700 dark:text-slate-300 group-hover:text-indigo-500 transition-colors">
+                    <div className="text-xs text-slate-600 dark:text-slate-400 mb-0.5">{item.label}</div>
+                    <div className="text-sm font-medium text-slate-800 dark:text-slate-300 group-hover:text-indigo-500 transition-colors">
                       {item.value}
                     </div>
                   </div>
@@ -150,7 +150,7 @@ export default function Contact({ personal, socials }: ContactProps) {
 
             {/* Social */}
             <div>
-              <div className="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-3">
+              <div className="text-xs font-semibold text-slate-600 dark:text-slate-400 uppercase tracking-wider mb-3">
                 Find me online
               </div>
               <div className="flex gap-2">
@@ -165,7 +165,7 @@ export default function Contact({ personal, socials }: ContactProps) {
                     viewport={{ once: true }}
                     transition={{ delay: 0.3 + i * 0.1, type: "spring" }}
                     whileHover={{ y: -2, scale: 1.05 }}
-                    className={`w-10 h-10 rounded-xl flex items-center justify-center text-slate-600 dark:text-slate-400 bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700 ${s.color} transition-all shadow-sm`}
+                    className={`w-10 h-10 rounded-xl flex items-center justify-center text-slate-700 dark:text-slate-400 bg-slate-50 dark:bg-slate-900/50 border border-slate-300 dark:border-slate-700 ${s.color} transition-all shadow-sm`}
                     aria-label={s.label}
                   >
                     <s.icon className="w-4 h-4" />
@@ -206,7 +206,7 @@ export default function Contact({ personal, socials }: ContactProps) {
             transition={{ duration: 0.6 }}
             className="lg:col-span-3"
           >
-            <div className="relative p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <div className="relative p-6 sm:p-8 rounded-2xl bg-slate-50 dark:bg-slate-900/50 border border-slate-300 dark:border-slate-800 shadow-sm">
               <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-t-2xl" />
 
               <AnimatePresence mode="wait">
@@ -226,7 +226,7 @@ export default function Contact({ personal, socials }: ContactProps) {
                       <CheckCircle className="w-8 h-8 text-green-500" />
                     </motion.div>
                     <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">Message Sent!</h3>
-                    <p className="text-slate-600 dark:text-slate-400 text-sm">
+                    <p className="text-slate-700 dark:text-slate-400 text-sm">
                       Thanks for reaching out. I&apos;ll get back to you within 24 hours.
                     </p>
                   </motion.div>

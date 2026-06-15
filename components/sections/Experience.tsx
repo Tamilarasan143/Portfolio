@@ -2,12 +2,118 @@
 
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { Briefcase, MapPin, Calendar, ChevronRight, Trophy, CheckCircle2 } from "lucide-react";
+import { Briefcase, MapPin, Calendar, ChevronRight, Trophy, CheckCircle2, ExternalLink } from "lucide-react";
+import Image from "next/image";
 import SectionHeader from "@/components/ui/SectionHeader";
 import type { Experience as ExperienceType } from "@/types/portfolio";
 
 interface ExperienceProps {
   experience: ExperienceType[];
+}
+
+const MONTH_MAP: Record<string, number> = {
+  jan: 0,
+  feb: 1,
+  mar: 2,
+  apr: 3,
+  may: 4,
+  jun: 5,
+  jul: 6,
+  aug: 7,
+  sep: 8,
+  oct: 9,
+  nov: 10,
+  dec: 11,
+};
+
+function getMonthIndex(part: string) {
+  if (/present/i.test(part)) {
+    const now = new Date();
+    return now.getFullYear() * 12 + now.getMonth();
+  }
+
+  const match = part.trim().match(/^([A-Za-z]+)\s+(\d{4})$/);
+  if (!match) {
+    return null;
+  }
+
+  const month = MONTH_MAP[match[1].slice(0, 3).toLowerCase()];
+  const year = Number(match[2]);
+
+  if (month === undefined || Number.isNaN(year)) {
+    return null;
+  }
+
+  return year * 12 + month;
+}
+
+function parseDurationRange(duration: string) {
+  const parts = duration.split(/\s*[–-]\s*/);
+  if (parts.length !== 2) {
+    return null;
+  }
+
+  const start = getMonthIndex(parts[0]);
+  const end = getMonthIndex(parts[1]);
+
+  if (start === null || end === null || end <= start) {
+    return null;
+  }
+
+  return { start, endExclusive: end };
+}
+
+function calculateExperienceMonths(experience: ExperienceType[]) {
+  const ranges = experience
+    .map((exp) => parseDurationRange(exp.duration))
+    .filter((range): range is { start: number; endExclusive: number } => range !== null)
+    .sort((a, b) => a.start - b.start);
+
+  if (ranges.length === 0) {
+    return 0;
+  }
+
+  const merged: Array<{ start: number; endExclusive: number }> = [ranges[0]];
+
+  for (let i = 1; i < ranges.length; i += 1) {
+    const current = ranges[i];
+    const last = merged[merged.length - 1];
+
+    if (current.start <= last.endExclusive) {
+      last.endExclusive = Math.max(last.endExclusive, current.endExclusive);
+      continue;
+    }
+
+    merged.push(current);
+  }
+
+  return merged.reduce((total, range) => total + (range.endExclusive - range.start), 0);
+}
+
+function formatExperience(months: number) {
+  const years = Math.floor(months / 12);
+  const remainingMonths = months % 12;
+  const yearLabel = years === 1 ? "year" : "years";
+  const monthLabel = remainingMonths === 1 ? "month" : "months";
+
+  if (years === 0) {
+    return `${remainingMonths} ${monthLabel}`;
+  }
+
+  if (remainingMonths === 0) {
+    return `${years} ${yearLabel}`;
+  }
+
+  return `${years} ${yearLabel} ${remainingMonths} ${monthLabel}`;
+}
+
+function getCompanyInitials(name: string) {
+  return name
+    .split(" ")
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((chunk) => chunk[0]?.toUpperCase() ?? "")
+    .join("");
 }
 
 function ExperienceCard({ exp, index }: { exp: ExperienceType; index: number }) {
@@ -41,27 +147,55 @@ function ExperienceCard({ exp, index }: { exp: ExperienceType; index: number }) 
           <div className="flex items-start justify-between mb-4">
             <div>
               <div className="flex items-center gap-2 mb-1">
-                <div className={`w-8 h-8 rounded-lg bg-gradient-to-br ${color} flex items-center justify-center shadow-md`}>
-                  <Briefcase className="w-4 h-4 text-white" />
+                <div className={`w-14 h-14 rounded-xl bg-gradient-to-br ${color} p-[1.5px] shadow-md`}>
+                  <div className="relative w-full h-full rounded-[10px] bg-white dark:bg-slate-900 overflow-hidden flex items-center justify-center p-1.5">
+                    {exp.companyImage ? (
+                      <Image
+                        src={exp.companyImage}
+                        alt={`${exp.company} logo`}
+                        fill
+                        sizes="56px"
+                        className="object-contain"
+                        unoptimized
+                      />
+                    ) : (
+                      <span className="text-xs font-bold text-slate-700 dark:text-slate-200">
+                        {getCompanyInitials(exp.company)}
+                      </span>
+                    )}
+                  </div>
                 </div>
                 <span className="text-xs font-semibold text-indigo-500 dark:text-indigo-400 uppercase tracking-wider">
                   {exp.type}
                 </span>
               </div>
               <h3 className="text-lg font-bold text-slate-900 dark:text-white">{exp.role}</h3>
-              <p className={`text-sm font-semibold bg-gradient-to-r ${color} bg-clip-text text-transparent`}>
-                {exp.company}
-              </p>
+              {exp.companyUrl ? (
+                <a
+                  href={exp.companyUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`inline-flex items-center gap-1 text-sm font-semibold bg-gradient-to-r ${color} bg-clip-text text-transparent hover:opacity-80 transition-opacity`}
+                >
+                  {exp.company}
+                  <ExternalLink className="w-3.5 h-3.5 text-slate-400 dark:text-slate-500" />
+                </a>
+              ) : (
+                <p className={`text-sm font-semibold bg-gradient-to-r ${color} bg-clip-text text-transparent`}>
+                  {exp.company}
+                </p>
+              )}
             </div>
+            <Briefcase className="w-4 h-4 text-slate-400 dark:text-slate-500 mt-1" />
           </div>
 
           {/* Meta */}
           <div className="flex flex-wrap gap-3 mb-4">
-            <div className="flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-400">
+            <div className="flex items-center gap-1.5 text-xs text-slate-700 dark:text-slate-400">
               <Calendar className="w-3.5 h-3.5" />
               {exp.duration}
             </div>
-            <div className="flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-400">
+            <div className="flex items-center gap-1.5 text-xs text-slate-700 dark:text-slate-400">
               <MapPin className="w-3.5 h-3.5" />
               {exp.location}
             </div>
@@ -147,6 +281,9 @@ export default function Experience({ experience }: ExperienceProps) {
     offset: ["start end", "end start"],
   });
   const lineHeight = useTransform(scrollYProgress, [0, 1], ["0%", "100%"]);
+  const totalExperienceMonths = calculateExperienceMonths(experience);
+  const totalExperienceLabel = formatExperience(totalExperienceMonths);
+  const uniqueCompaniesCount = new Set(experience.map((item) => item.company.toLowerCase())).size;
 
   return (
     <section id="experience" className="section-padding relative overflow-hidden">
@@ -159,6 +296,15 @@ export default function Experience({ experience }: ExperienceProps) {
           highlight="Journey"
           description="A timeline of my career growth, key roles, and impact across different organizations."
         />
+
+        <div className="mt-6 flex flex-wrap gap-3">
+          <div className="px-4 py-2 rounded-full bg-indigo-50 dark:bg-indigo-500/15 border border-indigo-200 dark:border-indigo-500/30 text-sm font-semibold text-indigo-700 dark:text-indigo-300">
+            {totalExperienceLabel} of experience
+          </div>
+          <div className="px-4 py-2 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-semibold text-slate-700 dark:text-slate-300">
+            {uniqueCompaniesCount} companies
+          </div>
+        </div>
 
         {/* Timeline */}
         <div ref={containerRef} className="mt-16 relative">
